@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flight recorder • Jetloom 9</title>
+    <meta name="theme-color" content="#021332" />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./recorder.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="brand" href="./index.html">JETLOOM <b>9</b></a>
+        <nav>
+          <a href="#finish">Photo finish</a><a href="#gold">Course</a
+          ><a href="#proof">Verify</a
+          ><a class="fly" href="./index.html">Play now ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="finish">
+        <div class="kicker">
+          Flight recorder &nbsp; / &nbsp; 01 &nbsp; • &nbsp; Selected computer
+          duel
+        </div>
+        <h1>Nine lead changes. <em>Ten points.</em></h1>
+        <p class="sub">
+          Orange hit all 27 gates. Blue missed one and still won. Drag the
+          marker to find the swing.
+        </p>
+        <div class="ledger">
+          <div
+            id="strip"
+            aria-label="Cumulative score"
+            aria-live="polite"
+          ></div>
+          <div class="chart">
+            <svg
+              id="swing"
+              role="img"
+              aria-label="Blue's lead after each gate. Orange leads below zero."
+              viewBox="0 0 1000 212"
+            ></svg>
+            <input
+              id="gate"
+              type="range"
+              min="1"
+              max="27"
+              value="27"
+              aria-label="Review gate"
+            />
+          </div>
+          <div class="legend">
+            <span>01 • Breakwater</span><span>10 • Sunspoke</span
+            ><span>19 • Orbit Pier</span>
+          </div>
+        </div>
+        <div class="next">
+          <div>
+            <b id="moment"></b>
+            <p id="what"></p>
+          </div>
+          <div class="links">
+            <a id="jump" href="./index.html#show=27">Watch gate</a
+            ><a class="fly" href="./index.html#show=full">Replay duel</a>
+          </div>
+        </div>
+        <div class="change">
+          <div>
+            <h2>One different press</h2>
+            <p>
+              Move one of Orange’s climbs before Gate 27 by up to twelve ticks.
+              Everything else stays fixed. The browser replays the full input
+              sequence.
+            </p>
+            <label class="shift" for="shift"
+              >Change at <span id="tmark"></span> <output id="by"></output
+            ></label>
+            <input
+              id="shift"
+              type="range"
+              min="-12"
+              max="12"
+              step="1"
+              value="0"
+            />
+            <div class="links">
+              <button id="reset">Original</button
+              ><button id="try">Coach’s pick</button
+              ><a id="challenge">Race this line ↗</a>
+            </div>
+          </div>
+          <div class="target">
+            <svg
+              id="wind"
+              viewBox="0 0 520 210"
+              role="img"
+              aria-label="Original and modified paths through the final gate"
+            ></svg>
+            <div id="note" aria-live="polite"></div>
+          </div>
+        </div>
+        <p class="source">
+          Built from two seeded feedback controllers. The duel was selected for
+          the close finish. <a id="blue">Challenge Blue</a> &nbsp;
+          <a id="orange">Challenge Orange</a>
+        </p>
+      </section>
+      <section id="gold">
+        <div class="kicker">
+          Course compiler &nbsp; / &nbsp; 02 &nbsp; • &nbsp; Reachability
+        </div>
+        <h2>Can anyone thread all nine diamonds?</h2>
+        <p class="sub">
+          A search tried 4,567,282 transitions across two routes. It returned
+          timed presses and releases. Pick a route to check it with the same
+          physics as the game.
+        </p>
+        <div class="links routes">
+          <button id="easy" aria-pressed="false">All blue</button
+          ><button id="hard" aria-pressed="true">Nine gold</button
+          ><a id="route-link" class="fly">Watch route</a>
+        </div>
+        <div class="ledger track">
+          <svg
+            id="path"
+            viewBox="0 0 1020 235"
+            role="img"
+            aria-label="A feasible path along the course"
+          ></svg>
+          <div class="legend">
+            <span>Blue ring</span><span>Gold diamond</span
+            ><span>Actual trace in white</span>
+          </div>
+        </div>
+        <div id="stats" aria-live="polite"></div>
+        <p class="source">
+          One decision every six ticks. Each state carries altitude, velocity
+          and the last button position. These machine-generated routes show
+          feasibility. They do not establish how easy the game feels for a
+          visitor.
+        </p>
+      </section>
+      <section id="proof">
+        <div class="kicker">
+          Cross-check &nbsp; / &nbsp; 03 &nbsp; • &nbsp; Local replay
+        </div>
+        <h2>One code, two readers</h2>
+        <p class="sub">
+          The browser and a separate Kotlin reader using the Java simulator
+          agreed on every sampled tick. The check covers altitude, speed and
+          running score.
+        </p>
+        <div id="proof-counts"></div>
+        <form id="audit">
+          <label for="input">Verify a challenge URL or code</label>
+          <div class="audit-bar">
+            <input
+              id="input"
+              type="text"
+              spellcheck="false"
+              autocomplete="off"
+              maxlength="1024"
+              placeholder="Paste a flight"
+            /><button class="fly">Run check</button>
+          </div>
+          <div class="links">
+            <button id="example" type="button">Load Orange</button
+            ><button id="break" type="button">Try a damaged code</button>
+          </div>
+          <div id="verdict" role="status"></div>
+        </form>
+        <p class="source">
+          No address is opened. Each code carries a version and checksum. Anyone
+          can generate one, so this cannot prove who flew. Use the standalone
+          reader for the second calculation. The readout above is computed in
+          your browser.
+        </p>
+        <div class="links">
+          <a class="fly" href="./source.zip" download>Source &amp; evidence</a
+          ><a href="./index.html">Back to the flight deck</a>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./recorder.js"></script>
+  </body>
+</html>

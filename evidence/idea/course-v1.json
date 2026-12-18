@@ -1,0 +1,29 @@
+{
+  "tool": "IntelliJ IDEA",
+  "version": "2025.1",
+  "build": "251.23774.435",
+  "action": "format",
+  "arguments": [
+    "-allowDefaults",
+    "$PROJECT_DIR$\\track\\src\\jetloom\\Course.java",
+    "$PROJECT_DIR$\\track\\src\\jetloom\\CourseCompiler.java",
+    "$PROJECT_DIR$\\track\\src\\jetloom\\Flight.java",
+    "$PROJECT_DIR$\\track\\test\\jetloom\\VerifyTrack.java"
+  ],
+  "started": "2026-12-17T08:15:21+00:00",
+  "before": {
+    "track/src/jetloom/Course.java": "839bbb7f19124fb6e19a18db9c97909c57aa04e8ef7d834a48dfe9031584a247",
+    "track/src/jetloom/CourseCompiler.java": "4a43acc47cad9b3c4167fd1a5f04d1bdfbb9edb6c54b6e2087db0680b868e714",
+    "track/src/jetloom/Flight.java": "a4dee2e2abcfe0f29c402e84c9cd83737a9e1d35cea210defd43d6dfd7316673",
+    "track/test/jetloom/VerifyTrack.java": "6d8d79c7c21563d1fc040f81d47fbf996c81bfac0c66088a2071ec306a1f2eea"
+  },
+  "finished": "2026-12-17T08:15:41+00:00",
+  "timeSeconds": 20.056,
+  "status": 0,
+  "after": {
+    "track/src/jetloom/Course.java": "64bd744b968a45ca86d9560eece097670bff45718cf927df00fb35c7d21c6a6e",
+    "track/src/jetloom/CourseCompiler.java": "70809311b31789f704f3e00927b74411c081f7f0c1523fcb4f8d9e9802fb0c37",
+    "track/src/jetloom/Flight.java": "fe4eb94c6d349f975e40348f9cb31c9bb1642b0d3f98df5685501505d650df56",
+    "track/test/jetloom/VerifyTrack.java": "750e93792012c43d5bd19cef98b1df283bd2ed89be82f1053ed15065d8d40a6b"
+  }
+}

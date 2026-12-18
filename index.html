@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#03183c" />
+    <meta
+      name="description"
+      content="A 36-second air race for one or two pilots. Climb through the gates and leave your line for the next player."
+    />
+    <title>Jetloom 9 • Breakwater Cup</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23052454'/%3E%3Cpath fill='%23ffec49' d='M6 24h90L80 39H23zm21 20h51L65 58H42zm20 19h16L52 75z'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./air.css" />
+  </head>
+  <body>
+    <main id="air" data-screen="home">
+      <canvas id="vista" aria-hidden="true"></canvas>
+      <div id="loading" role="status">
+        <span>Building the flight deck…</span>
+      </div>
+      <section id="home" aria-label="Starting line" hidden>
+        <header class="top chrome">
+          <div class="brand">
+            <svg viewBox="0 0 98 57" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M0 2h98L83 16H17zm20 19h59L64 35H37zm21 19h19L50 52z"
+              />
+              <path fill="#ffe14a" d="M0 2h20l16 14H17z" />
+            </svg>
+            <div><b>Breakwater Cup</b><small>Flight arcade</small></div>
+          </div>
+          <div class="tools">
+            <button
+              type="button"
+              id="audio"
+              class="soft icon"
+              aria-label="Mute audio"
+              title="Mute audio (M)"
+            >
+              <i data-icon="Volume2"></i>
+            </button>
+            <button
+              type="button"
+              class="soft icon"
+              id="full"
+              aria-label="Full screen"
+              title="Full screen (F)"
+            >
+              <i data-icon="Maximize"></i>
+            </button>
+            <button
+              type="button"
+              id="gear"
+              class="soft icon"
+              aria-label="Settings and booth mode"
+              title="Settings and booth mode"
+            >
+              <i data-icon="Settings2"></i>
+            </button>
+          </div>
+        </header>
+        <div class="splash">
+          <span class="eyeline"
+            ><i class="slashes"></i><span>36-second air race</span></span
+          >
+          <h1 aria-label="Jetloom 9"><span>JETLOOM</span><em>9</em></h1>
+          <div class="tagline" id="tagline">
+            Thread the gates. Set the line to beat.
+          </div>
+          <div class="legend">
+            <span><i data-icon="ArrowUpRight"></i><b>Hold</b> to climb</span
+            ><i></i
+            ><span
+              ><i data-icon="ArrowDownRight"></i><b>Release</b> to dive</span
+            >
+          </div>
+          <div class="modes">
+            <button id="solo" type="button" class="go primary">
+              <i data-icon="Play"></i><span>Fly solo</span><kbd>Space</kbd>
+            </button>
+            <button id="duel" type="button" class="go secondary">
+              <i data-icon="Swords"></i><span>Duel</span><kbd>2P</kbd>
+            </button>
+          </div>
+          <div class="extras">
+            <button class="small" id="learn">
+              <i data-icon="BookOpen"></i>Flight school</button
+            ><i></i
+            ><button id="rival" class="small">
+              <i data-icon="Flag"></i><span id="rival-label">Pace pilot</span
+              ><i data-icon="ChevronRight"></i>
+            </button>
+          </div>
+        </div>
+        <button id="hangar" class="foot chrome" type="button">
+          <i class="wing" data-icon="Waypoints"></i>
+          <div class="foot-title">
+            <b>Formation</b><span id="slots">0 / 9</span>
+          </div>
+          <div class="slots" id="wing-slots" aria-hidden="true"></div>
+          <span id="legend-line">The last nine pilots fly together.</span>
+          <span class="link">Flight board<i data-icon="ArrowUpRight"></i></span>
+        </button>
+      </section>
+      <section id="track" hidden aria-label="Air race">
+        <div id="dash"></div>
+        <span id="control-help" class="reader"
+          >Press and hold to climb. Release to dive. P1 uses Space. P2 uses
+          Enter.</span
+        >
+        <div id="call" role="status"></div>
+        <div id="taps"></div>
+        <button
+          type="button"
+          id="break"
+          class="soft icon"
+          aria-label="Pause race (Esc)"
+        >
+          <i data-icon="Pause"></i>
+        </button>
+        <div id="viewbar" hidden></div>
+      </section>
+      <section id="results" hidden aria-label="Race results"></section>
+      <dialog id="sheet" aria-labelledby="dialog-name">
+        <div class="cap">
+          <h2 id="dialog-name"></h2>
+          <button id="dismiss" aria-label="Back" class="icon">
+            <i data-icon="X"></i>
+          </button>
+        </div>
+        <div id="inside"></div>
+      </dialog>
+      <div class="toast" id="toast" role="status"></div>
+      <div class="reader" id="notes" role="status"></div>
+      <noscript>Enable JavaScript to play the air race.</noscript>
+    </main>
+    <script type="module" src="./air.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "method": "One local headless browser run in real time, cold-starting a 36 s duel. JS timers dispatch synthetic keyboard events. Timing counts requestAnimationFrame callbacks, which do not measure physical display output. Gameplay updates are fixed at 60 Hz.",
+  "resolution": [
+    1366,
+    768
+  ],
+  "callbacks": 10784,
+  "spanMs": 36005.9,
+  "meanCallbacksPerSecond": 299.48,
+  "quantiles": [
+    0,
+    0.5,
+    0.9,
+    0.95,
+    0.99,
+    1
+  ],
+  "gapMs": [
+    2.7,
+    3.3,
+    3.4,
+    3.4,
+    3.5,
+    6.8
+  ],
+  "gapsOver50ms": 0,
+  "dispatchDeviationMs": [
+    -0.63,
+    1.4,
+    2.67,
+    3.1,
+    4.3,
+    5.57
+  ],
+  "buttonEvents": 92,
+  "points": [
+    2145,
+    3005
+  ],
+  "verifiedReadbacks": [
+    2145,
+    3005
+  ]
+}

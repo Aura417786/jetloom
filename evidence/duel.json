@@ -1,0 +1,45 @@
+{
+  "note": "Selected simulated duel. Computer controls only.",
+  "pilots": [
+    {
+      "seed": 27424,
+      "settings": {
+        "cadence": 12,
+        "wait": 4,
+        "error": 28,
+        "predict": 12,
+        "kites": 60
+      },
+      "code": "AgUXGx0bHg4XJQ0UGh4WFAoJFiUYHCcWGQkaFRYiExwpHBg_ExUoFy4ZGCYPDhYPGi8ODRcTExgtDg4hDxkaFxQaExgkDAsMFg8YPQwMFw80FBlEIg8Vf5c",
+      "points": 4420,
+      "gates": 26,
+      "changes": 86,
+      "tip": {
+        "gate": 26,
+        "by": -2,
+        "which": 79,
+        "other": 4560
+      }
+    },
+    {
+      "seed": 27859,
+      "settings": {
+        "cadence": 11,
+        "wait": 3,
+        "error": 37,
+        "predict": 12,
+        "kites": 21
+      },
+      "code": "AgQWGRcWHxUbFggmEB8jFxsXFxUSDDEYFR8bGRcZGBgVFRUUCyMUFBsOFBYqEhkYEwwKIRETDBQJCBYZNRoUGRYhERYYFxYZCQwrFCASGyMOFw4OHxETCxQLDSAODhUVDBJ_5Q",
+      "points": 4410,
+      "gates": 27,
+      "changes": 97,
+      "tip": {
+        "gate": 27,
+        "by": 12,
+        "which": 90,
+        "other": 4540
+      }
+    }
+  ]
+}

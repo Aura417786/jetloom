@@ -1,0 +1,45 @@
+{
+  "report": "flight-v6-inspectjs",
+  "scope": "Isolated src mirror. Problem counts read from XML. Report generation can have gaps.",
+  "items": {
+    "CssNonIntegerLengthInPixels": 2,
+    "CssOverwrittenProperties": 2,
+    "CssUnknownTarget": 40,
+    "CssUnusedSymbol": 89,
+    "ES6UnusedImports": 3,
+    "ExceptionCaughtLocallyJS": 4,
+    "HtmlUnknownAttribute": 2,
+    "HtmlWrongAttributeValue": 4,
+    "JSBitwiseOperatorUsage": 2,
+    "JSCheckFunctionSignatures": 4,
+    "JSFileReferences": 6,
+    "JSIgnoredPromiseFromCall": 3,
+    "JSJQueryEfficiency": 20,
+    "JSUnresolvedReference": 21,
+    "JSUnusedGlobalSymbols": 6,
+    "JSValidateTypes": 1,
+    "NpmUsedModulesInstalled": 2,
+    "SpellCheckingInspection": 50,
+    "UnnecessaryLocalVariableJS": 1
+  },
+  "unusedImports": [
+    [
+      "hud.mjs",
+      "4",
+      "Unused import specifier pad",
+      "WARNING"
+    ],
+    [
+      "poster.mjs",
+      "2",
+      "Unused import specifier clamp",
+      "WARNING"
+    ],
+    [
+      "poster.mjs",
+      "2",
+      "Unused import specifier disk",
+      "WARNING"
+    ]
+  ]
+}

@@ -1,0 +1,382 @@
+dialog {
+  border: 1px solid #6795c5;
+  background: #031836;
+  color: white;
+  max-width: min(95vw, 38em);
+  width: 38em;
+  max-height: min(
+    92dvh,
+    calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 1em)
+  );
+  padding: 0;
+  border-radius: 14px;
+  font: 550 clamp(15px, min(1.24vw, 2.37dvh), 26px)/1.46 var(--body);
+  box-shadow: 0 1.4em 5em #010c2359;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+  scroll-padding: 6em 0 1em;
+  scrollbar-color: #6383a5 #041736;
+}
+dialog::backdrop {
+  background: #000e31bb;
+  backdrop-filter: blur(6px);
+}
+.cap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5em;
+  padding: 0.85em 1.75em 0.85em 2em;
+  border-bottom: 1px solid #6290bc54;
+  position: sticky;
+  top: 0;
+  background: linear-gradient(110deg, #0a3465, #041c40);
+  z-index: 2;
+}
+.cap h2 {
+  font: italic 800 2.38em/1 var(--title);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.cap .icon {
+  background: #02102f80;
+}
+#inside {
+  padding: 1.44em 2em 1.8em;
+}
+dialog p {
+  color: #f1faff;
+  margin-top: 0.83em;
+}
+dialog p:first-child {
+  margin-top: 0;
+}
+.fine {
+  font-size: max(14px, 0.89em);
+  color: #c2e1ff;
+}
+#inside .warning,
+#import-error {
+  color: #ffe682;
+}
+.end {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.69em;
+  margin: 1.18em 0 0.54em;
+}
+.end .go {
+  font-size: 1.4em;
+  gap: 0.45em;
+  padding: 0.46em 0.88em;
+  min-height: 48px;
+  margin-left: 0.13em;
+  margin-right: 0.25em;
+}
+.end .act {
+  font-size: max(14px, 0.93em);
+  padding: 0.43em 0.88em;
+  min-height: 48px;
+}
+.end a {
+  margin-left: auto;
+  padding: 0.35em 0;
+}
+.gold-action {
+  background: var(--sun);
+  color: var(--ink);
+  font-weight: 700;
+}
+.gold-action:hover:enabled {
+  background: #fff78b;
+  color: var(--ink);
+}
+.prefs,
+.rivals,
+.drills,
+.logs {
+  display: grid;
+  gap: 0.61em;
+}
+.prefs {
+  gap: 0.25em;
+}
+.level {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  min-height: 48px;
+}
+.level span,
+.switch b,
+.rivals b,
+.drills b {
+  font-weight: 700;
+}
+.level span {
+  width: 4.15em;
+}
+.level input {
+  flex: 1;
+  min-width: 2.5em;
+  height: 44px;
+}
+.level output {
+  text-align: end;
+  min-width: 3.27em;
+  padding-right: 0.2em;
+  font: 0.9em var(--mono);
+}
+dialog input {
+  accent-color: var(--sun);
+}
+.switch,
+.rivals button,
+.log {
+  padding: 0.68em 0.88em;
+  gap: 0.8em;
+  border: 1px solid #6795c561;
+  border-radius: 0.54em;
+  text-align: left;
+  background: #092653;
+}
+.switch > span,
+.rivals span,
+.log div {
+  flex: 1;
+  line-height: 1.2;
+}
+.switch small,
+.rivals small,
+.log small {
+  display: block;
+  font-size: max(13px, 0.82em);
+  margin-top: 0.26em;
+  color: #bfdeff;
+}
+.switch i {
+  background: #07132a;
+  position: relative;
+  border: 1px solid #86acf0;
+  border-radius: 100px;
+  width: 2.75em;
+  height: 1.6em;
+  flex: none;
+  box-sizing: border-box;
+}
+.switch i:before {
+  content: "";
+  position: absolute;
+  left: 0.18em;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.04em;
+  height: 1.04em;
+  background: #bdd6f0;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px #00103254;
+}
+.switch[aria-checked="true"] i {
+  background: #8ef9ff;
+  border-color: #65f3ff;
+}
+.switch[aria-checked="true"] i:before {
+  background: #011538;
+  left: auto;
+  right: 0.18em;
+}
+.drills > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 1em;
+  padding-bottom: 0.78em;
+  color: #d6ecff;
+  font-size: 0.96em;
+}
+.drills i {
+  background: #0b3c6c;
+  color: var(--sky);
+  border: 1px solid #37658a;
+  flex: none;
+  border-radius: 0.52em;
+  width: 2.66em;
+  height: 2.66em;
+  display: grid;
+  place-items: center;
+}
+.drills svg {
+  height: 1.6em;
+  width: 1.6em;
+}
+.drills > div:nth-child(n + 3) i {
+  color: var(--sun);
+}
+.drills b {
+  display: block;
+  color: white;
+  font-size: 1.12em;
+  margin-bottom: 0.21em;
+}
+.teams {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.72em;
+  margin: 1.24em 0;
+}
+.teams div {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 0.37em;
+  background: linear-gradient(119deg, var(--base-hud), #0a254d);
+  border-top: 0.24em solid var(--paint);
+  padding: 1em 0.48em;
+  border-radius: 0.42em;
+}
+.teams strong {
+  font: italic 800 2.3em var(--title);
+}
+.teams b {
+  color: var(--paint);
+}
+.teams span {
+  font-size: 0.87em;
+  text-align: center;
+}
+.rivals,
+.logs,
+#import-flight,
+.subtle {
+  margin-top: 1.19em;
+}
+.rivals button[aria-pressed="true"] {
+  border-color: #ffde62;
+  background: #0c3a67;
+}
+.rivals button > svg:first-child {
+  color: var(--sky);
+  width: 1.44em;
+  height: 1.44em;
+}
+.rivals strong,
+.log strong {
+  font: italic 800 1.58em var(--title);
+}
+.rivals svg:last-child {
+  color: var(--sun);
+}
+#ticket-entry,
+#manual {
+  padding: 0.61em 0.81em;
+  width: 100%;
+  border: 1px solid #83a3c7;
+  border-radius: 6px;
+  color: white;
+  background: #000f2b;
+  min-height: 44px;
+  min-width: 0;
+  user-select: text;
+}
+#manual {
+  margin-top: 0.85em;
+}
+#import-flight div {
+  display: flex;
+  gap: 0.6em;
+  margin-top: 0.62em;
+}
+#ticket-entry::placeholder {
+  color: #a2c8eb;
+}
+.log {
+  display: flex;
+  padding: 0.4em 0.54em 0.4em 1em;
+  align-items: center;
+  gap: 0.45em;
+}
+.log button {
+  background: #03183e;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 0.44em;
+  border: 1px solid #6c93b7;
+}
+.log strong {
+  margin-right: 0.47em;
+}
+.log div svg {
+  color: var(--sun);
+  vertical-align: middle;
+  margin-left: 0.6em;
+}
+.subtle {
+  background: none;
+  border: 0;
+  font-size: 0.86em;
+  color: #d0e3ff;
+}
+.danger {
+  color: #ffcab6;
+  border-color: #fc784f;
+}
+@media (max-width: 565px) {
+  .cap {
+    padding: 0.75em 1em;
+  }
+  .cap h2 {
+    font-size: 1.99em;
+  }
+  #inside {
+    padding: 1.09em 1.13em 1.43em;
+  }
+  dialog {
+    max-width: 94vw;
+  }
+  .drills > div {
+    gap: 0.64em;
+  }
+  .rivals button {
+    gap: 0.59em;
+  }
+  .log {
+    padding: 0.49em 0.33em 0.49em 0.59em;
+    gap: 0.37em;
+  }
+  .log strong {
+    margin-right: 0.16em;
+    font-size: 1.36em;
+  }
+  .log small {
+    font-size: 0.76em;
+  }
+  .teams {
+    gap: 0.46em;
+  }
+  .end .act {
+    padding: 0.49em 0.75em;
+    gap: 0.39em;
+  }
+  .end .go {
+    font-size: 1.32em;
+  }
+}
+@media (max-width: 380px) {
+  .rivals button > svg:first-child,
+  .log div svg,
+  .log small {
+    display: none;
+  }
+  .teams b {
+    font-size: 0.92em;
+  }
+  .teams strong {
+    font-size: 1.98em;
+  }
+  .log button {
+    min-width: 42px;
+  }
+  #inside {
+    padding: 1.09em 0.86em;
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "jetloom-nine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-button aerial races in a stadium woven out of nine real flights.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "start": "node serve.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "5.3.1",
+    "@fontsource/barlow-condensed": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "lucide": "1.93.0",
+    "qrcode-generator": "2.0.4"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "jsqr": "1.4.0",
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "report": "flight-v8-inspectjs",
+  "scope": "Isolated src mirror. Problem counts read from XML. Report generation can have gaps.",
+  "items": {
+    "CssNonIntegerLengthInPixels": 2,
+    "CssUnusedSymbol": 18,
+    "ExceptionCaughtLocallyJS": 4,
+    "HtmlUnknownAttribute": 2,
+    "HtmlWrongAttributeValue": 4,
+    "JSBitwiseOperatorUsage": 2,
+    "JSCheckFunctionSignatures": 1,
+    "JSJQueryEfficiency": 20,
+    "JSUnresolvedReference": 15,
+    "JSUnusedGlobalSymbols": 4,
+    "SpellCheckingInspection": 50
+  },
+  "unusedImports": []
+}

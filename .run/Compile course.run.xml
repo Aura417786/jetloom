@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Compile course" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="jetloom.CourseCompiler" />
+    <module name="Jetloom" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="PROGRAM_PARAMETERS" value="src/course.json" />
+    <option name="VM_PARAMETERS" value="-Xmx256m -ea" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>

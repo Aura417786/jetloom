@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Verify track" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="jetloom.VerifyTrack" />
+    <module name="Jetloom" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="VM_PARAMETERS" value="-Xmx256m -ea" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>

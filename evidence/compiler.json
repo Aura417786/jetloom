@@ -1,0 +1,19 @@
+{
+  "use": "IDEA_HOME",
+  "courseSHA256": "b4b73d593ef33e84f1dbc358af25ccc4c74be99495ac8bd481bc42273654d3e6",
+  "kotlinReader": "4c391ab6f3f14b9dff4c9f902cd9ea66890752713217437b7e2ce810649552d0",
+  "readerResult": "4410 27 4 8 97 225d0014ee68bdb6f52fcdff51965f2da3842ebd6375d845c64e0f6801c08a4d",
+  "java": {
+    "track/src/jetloom/Flight.java": "45f82221b2a7ff8ae6e0167e50714dc89b7f796df6be7401cf7a220cf19f8733",
+    "track/src/jetloom/Course.java": "64bd744b968a45ca86d9560eece097670bff45718cf927df00fb35c7d21c6a6e",
+    "track/src/jetloom/CourseCompiler.java": "70809311b31789f704f3e00927b74411c081f7f0c1523fcb4f8d9e9802fb0c37",
+    "track/test/jetloom/VerifyTrack.java": "47bf691485f2f51a5158cf86c3c6fbbc6ff6c13f9117464ea5178b939320a72d"
+  },
+  "ide": {
+    "name": "IntelliJ IDEA",
+    "version": "2025.1",
+    "buildNumber": "251.23774.435"
+  },
+  "javac": "javac 21.0.6",
+  "kotlinJarSHA256": "ba530c156673c858fccb7039b9a9fb415eba92aa8198965339cf3570f5649847"
+}

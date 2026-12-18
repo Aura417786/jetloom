@@ -1,0 +1,32 @@
+{
+  "generator": "xorshift32",
+  "seed": 8674013,
+  "valid": 1111,
+  "damaged": 214,
+  "comparedTicks": 2399760,
+  "mismatches": 0,
+  "fields": [
+    "position",
+    "velocity",
+    "cumulative score"
+  ],
+  "summary": [
+    "points",
+    "hits",
+    "gold",
+    "centers",
+    "input changes"
+  ],
+  "inputSHA256": "0dd2b3dbfeac28d14d71e4ac8dd9b8b66feec14c2696ae5ce6f20c36c7c13601",
+  "outputSHA256": "73bdeeed5520f19a1562e014f6d0a38f1413cb967de1e2715e5270908b04f074",
+  "sources": {
+    "lab/parity.mjs": "ea94553c612b594b258faf96b73e412865a2fda4c4178ed53b64c3122b5d1497",
+    "audit/FlightAudit.kt": "4c391ab6f3f14b9dff4c9f902cd9ea66890752713217437b7e2ce810649552d0",
+    "track/src/jetloom/Flight.java": "45f82221b2a7ff8ae6e0167e50714dc89b7f796df6be7401cf7a220cf19f8733",
+    "track/src/jetloom/Course.java": "64bd744b968a45ca86d9560eece097670bff45718cf927df00fb35c7d21c6a6e",
+    "src/flight.mjs": "de7ace551ceba8a41bfacd47ac0a1c450821284d7e170904680b7922ff01b60a",
+    "src/replay.mjs": "834b7366f31b9524a8d8da4ff37498aed3b620070df345f9629c04d0d28d1762",
+    "src/course.json": "b4b73d593ef33e84f1dbc358af25ccc4c74be99495ac8bd481bc42273654d3e6",
+    "src/practice.json": "0357c71c44cac2af1a205fc18eac0ade8047b8f3cc6a82b6b38708f8c9cf21ae"
+  }
+}
