@@ -55,6 +55,7 @@ Release to accelerate down. The nose keeps some speed when you switch direction.
 | `node lab/rehearse.mjs` | Replays both seeded pilots and checks the selected photo finish. |
 | `node lab/sensitivity.mjs` | Runs 2,400 synthetic pilots and 3,000 timing perturbations. No people took part. |
 | `node lab/rebuild.mjs` | Compiles the Java course, runs its tests and compares it with the shipped course. With the Kotlin compiler, it also checks the second reader. |
+| `node lab/parent-audit.mjs` | Tests every parent index with three speed limits. See [the two Java findings](evidence/README.md#how-an-unreachable-check-earned-its-place) and [results](evidence/state-limit.json). Requires Java 17 or newer. |
 
 Set `IDEA_HOME` to a local IntelliJ IDEA installation with a bundled JDK and Kotlin compiler. This build used IDEA 2025.1, JetBrains Runtime 21.0.6 and the bundled Kotlin compiler. Alternatively set `JAVA_HOME` to a JDK 17+ and `KOTLIN_HOME` to a Kotlin JVM compiler distribution with `lib/kotlin-compiler.jar`. A JDK alone suffices for the course. See [the evidence guide](evidence/README.md) before using `--save`.
 

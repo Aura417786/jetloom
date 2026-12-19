@@ -1,0 +1,31 @@
+{
+  "scope": "Exhaustive parent-key test. Temporary variants change one speed constant.",
+  "sourceSha256LF": {
+    "Course.java": "64bd744b968a45ca86d9560eece097670bff45718cf927df00fb35c7d21c6a6e",
+    "CourseCompiler.java": "70809311b31789f704f3e00927b74411c081f7f0c1523fcb4f8d9e9802fb0c37",
+    "Flight.java": "45f82221b2a7ff8ae6e0167e50714dc89b7f796df6be7401cf7a220cf19f8733"
+  },
+  "results": [
+    {
+      "max": 8,
+      "original": false,
+      "states": 27234,
+      "lossy": 0,
+      "rejected": false
+    },
+    {
+      "max": 9,
+      "original": true,
+      "states": 30438,
+      "lossy": 0,
+      "rejected": false
+    },
+    {
+      "max": 10,
+      "original": false,
+      "states": 33642,
+      "lossy": 874,
+      "rejected": true
+    }
+  ]
+}

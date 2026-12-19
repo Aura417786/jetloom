@@ -1,0 +1,123 @@
+{
+  "scope": "Command-line inspection of four Java files on two isolated mirrors. The second copy has no synthetic class. The earlier failed scans are documented separately.",
+  "release": "847590e555df7c2265c536f41abf479f6c593c4a",
+  "sdk": "17",
+  "runtime": "JetBrains Runtime 21.0.6",
+  "os": "Windows",
+  "plugins": "com.intellij.java and required platform components",
+  "order": [
+    "Index with the IDE warmup command, build disabled.",
+    "Inspect track with GameLogic.xml at verbosity 2.",
+    "Count XML tool findings and compare original source hashes."
+  ],
+  "runs": [
+    {
+      "product": "IntelliJ IDEA",
+      "build": "251.23774.435",
+      "version": "2025.1",
+      "control": true,
+      "started": "2026-12-19T06:07:28+00:00",
+      "finished": "2026-12-19T06:07:43+00:00",
+      "time_s": 15.13,
+      "exit": 0,
+      "published_sha256": {
+        "track/src/jetloom/Course.java": "7104ca65324ced9dad46a55b0ec7e6f29c5eaa57f68a408016e765827f2f8c3a",
+        "track/src/jetloom/CourseCompiler.java": "70809311b31789f704f3e00927b74411c081f7f0c1523fcb4f8d9e9802fb0c37",
+        "track/src/jetloom/Flight.java": "f275c92b0f7a2089f2ee6189a62523bba3bc56adba662284a18568b5bd0ce582",
+        "track/test/jetloom/VerifyTrack.java": "d0c940dd20c8e15d1806a8a6b17cdbc2414ea00532737b163745beb8f013a823"
+      },
+      "mirror_after_sha256": {
+        "track/src/jetloom/Course.java": "7104ca65324ced9dad46a55b0ec7e6f29c5eaa57f68a408016e765827f2f8c3a",
+        "track/src/jetloom/CourseCompiler.java": "70809311b31789f704f3e00927b74411c081f7f0c1523fcb4f8d9e9802fb0c37",
+        "track/src/jetloom/Flight.java": "f275c92b0f7a2089f2ee6189a62523bba3bc56adba662284a18568b5bd0ce582",
+        "track/test/jetloom/VerifyTrack.java": "d0c940dd20c8e15d1806a8a6b17cdbc2414ea00532737b163745beb8f013a823"
+      },
+      "profile_sha256": "9f9fadcdf80252b19af1a5242a62ee751a6041146920600a20af31d3cc8b5399",
+      "reports": {
+        ".descriptions.xml": 0,
+        "ConditionCoveredByFurtherCondition.xml": 1,
+        "ConstantValue.xml": 2,
+        "DataFlowIssue.xml": 2,
+        "DivideByZero.xml": 1,
+        "DuplicateCondition.xml": 2,
+        "IntegerDivisionInFloatingPointContext.xml": 1,
+        "SpellCheckingInspection.xml": 1,
+        "unused.xml": 7
+      },
+      "indexed": 26711,
+      "session_warning": "An IDE background task reported an empty title.",
+      "control_codes": {
+        "ConditionCoveredByFurtherCondition": 1,
+        "ConstantValue": 1,
+        "DataFlowIssue": 2,
+        "DivideByZero": 1,
+        "DuplicateCondition": 2,
+        "IntegerDivisionInFloatingPointContext": 1,
+        "unused": 7
+      },
+      "synthetic_probe_sha256": "5e755bf69cdba548d4fa6d8f2600c40cd25704ed54ade2651badc2b78ca3c392",
+      "project_findings": [
+        [
+          "CourseCompiler.java",
+          "42",
+          "ConstantValue",
+          "Constant values",
+          "Condition <code>SIZE > Short.MAX_VALUE</code> is always <code>false</code>"
+        ],
+        [
+          "VerifyTrack.java",
+          "61",
+          "SpellCheckingInspection",
+          "Typo",
+          "Typo: In word 'roundtrip'"
+        ]
+      ]
+    },
+    {
+      "product": "IntelliJ IDEA",
+      "build": "251.23774.435",
+      "version": "2025.1",
+      "control": false,
+      "started": "2026-12-19T06:08:30+00:00",
+      "finished": "2026-12-19T06:08:45+00:00",
+      "time_s": 14.92,
+      "exit": 0,
+      "published_sha256": {
+        "track/src/jetloom/Course.java": "7104ca65324ced9dad46a55b0ec7e6f29c5eaa57f68a408016e765827f2f8c3a",
+        "track/src/jetloom/CourseCompiler.java": "70809311b31789f704f3e00927b74411c081f7f0c1523fcb4f8d9e9802fb0c37",
+        "track/src/jetloom/Flight.java": "f275c92b0f7a2089f2ee6189a62523bba3bc56adba662284a18568b5bd0ce582",
+        "track/test/jetloom/VerifyTrack.java": "d0c940dd20c8e15d1806a8a6b17cdbc2414ea00532737b163745beb8f013a823"
+      },
+      "mirror_after_sha256": {
+        "track/src/jetloom/Course.java": "7104ca65324ced9dad46a55b0ec7e6f29c5eaa57f68a408016e765827f2f8c3a",
+        "track/src/jetloom/CourseCompiler.java": "70809311b31789f704f3e00927b74411c081f7f0c1523fcb4f8d9e9802fb0c37",
+        "track/src/jetloom/Flight.java": "f275c92b0f7a2089f2ee6189a62523bba3bc56adba662284a18568b5bd0ce582",
+        "track/test/jetloom/VerifyTrack.java": "d0c940dd20c8e15d1806a8a6b17cdbc2414ea00532737b163745beb8f013a823"
+      },
+      "profile_sha256": "9f9fadcdf80252b19af1a5242a62ee751a6041146920600a20af31d3cc8b5399",
+      "reports": {
+        ".descriptions.xml": 0,
+        "ConstantValue.xml": 1,
+        "SpellCheckingInspection.xml": 1
+      },
+      "indexed": 26708,
+      "session_warning": "An IDE background task reported an empty title.",
+      "project_findings": [
+        [
+          "CourseCompiler.java",
+          "42",
+          "ConstantValue",
+          "Constant values",
+          "Condition <code>SIZE > Short.MAX_VALUE</code> is always <code>false</code>"
+        ],
+        [
+          "VerifyTrack.java",
+          "61",
+          "SpellCheckingInspection",
+          "Typo",
+          "Typo: In word 'roundtrip'"
+        ]
+      ]
+    }
+  ]
+}

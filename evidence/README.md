@@ -30,4 +30,24 @@ Each command opens an ephemeral local HTTP server and an isolated headless brows
 
 The [formatter receipt](idea/course-v1.json) has historical LF-normalized SHA-256 values, taken before later Java fixes. The web inspection receipts cover isolated copies, with file hashes recorded before and after. The findings files summarize per-tool XML output. Compare the [earlier web run](idea/flight-v6-inspectjs-findings.json) and [later web run](idea/flight-v9-inspectjs-findings.json). The later copy also included more dependency files, so broad differences in counts do not measure improvement. The three unused imports removed from the client are verifiable directly.
 
-Some diagnostic messages were missing for an IDE inspection tool, and the web report still includes warnings such as unresolved references, inferred template attributes, selectors and spelling. Some are heuristic, e.g. our local `$` DOM helper triggers jQuery suggestions. The separate Java inspection in a headless IDE had inconsistent SDK indexing. A disposable negative-control copy did not complete, and an attempt to isolate the troublesome database plugin hit a JBR crash. No Java inspection pass is claimed. The formatter, strict compiler, executable tests and independent decoder run separately. Only sanitized command metadata and summarized findings are distributed. Paths, workspace state, private caches, raw logs and the disposable negative control are excluded.
+Some diagnostic messages were missing for an IDE inspection tool, and the web report still includes warnings such as unresolved references, inferred template attributes, selectors and spelling. Some are heuristic, e.g. our local `$` DOM helper triggers jQuery suggestions. The separate Java inspection in a headless IDE had inconsistent SDK indexing. A disposable negative-control copy did not complete, and an attempt to isolate the troublesome database plugin hit a JBR crash. That first attempt produced no usable Java inspection results. The follow-up below used a newly indexed project. The formatter, strict compiler, executable tests and independent decoder run separately. Only sanitized command metadata and summarized findings are distributed. Paths, workspace state, private caches, raw logs and the disposable negative control are excluded.
+
+## How an unreachable check earned its place
+
+A replay stores a reference to the previous state for each step in the course search. The reference fits in a signed Java `short`. On the shipped track there are 801 altitudes, 19 speeds and two button positions. All 30,438 keys round-trip. IntelliJ was right to flag [line 42](../track/src/jetloom/CourseCompiler.java#L42) as always false for those constants.
+
+What happens if a designer makes the aircraft one unit faster? The [audit](../lab/parent-audit.mjs) copies three source files to an empty temporary directory for each build. It changes only the speed limit in the two neighboring cases, compiles with `--release 17 -Xlint:all -Werror` and tests every key through both the state codec and the actual signed narrowing conversion. It then constructs the compiler with an empty gate list, isolating the size guard. The game and its course stay unchanged.
+
+| Speed cap | Keys | Keys changed by narrowing | Constructor |
+|---:|---:|---:|---|
+| 8 | 27,234 | 0 | Accepted |
+| 9 (shipped) | 30,438 | 0 | Accepted |
+| 10 | 33,642 | 874 | Rejected by the guard |
+
+Run `node lab/parent-audit.mjs` from the root with a JDK on your path or set `JAVA_HOME`. The [recorded results](state-limit.json) agreed using JDK 17 and the bundled JetBrains Runtime 21 compiler. Counts measure the possible keys, including ones a legal flight might never visit. The original guard is deliberately conservative.
+
+### What the IDE actually checked
+
+On December 19, 2026 we ran the [IntelliJ command-line inspector](https://www.jetbrains.com/help/idea/command-line-code-inspector.html) on two copies of the same four Java files. The first run used a throwaway class containing a division by zero, an invalid array index, a repeated condition, an integer ratio and a null dereference. All five were identified among 15 reported items on the disposable class. The second copy contained just the released sources. Both runs reported the same two items on those sources. The other finding concerned the spelling of `roundtrip` in the test success message. Neither required a change to gameplay.
+
+The earlier failure was consistent with [IDEA-365498](https://youtrack.jetbrains.com/issue/IDEA-365498). We used a dedicated IDE cache with Java support, SDK 17, and the IDE warmup command with builds disabled. After indexing, each inspection used the [GameLogic profile](../.idea/inspectionProfiles/GameLogic.xml) on `track`. Both commands exited successfully. Both sessions also logged an empty IDE task title. [Receipts](idea/java-verified.json) include the SHA-256 fingerprints, times, scope and counts. The playable archive retains the first build. The new audit, receipts and notes are additions to this repository.
